@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "currency": "ZAR",
+  "stones": [
+    {
+      "id": "a1-c1",
+      "code": "WT001",
+      "name": "Great Stone",
+      "aliases": [
+        "Option A" , "wim-heads", "heads"
+      ],
+      "price": 5300,
+      "image": "../assets/images/c-1/a1-c1.jpg",
+      "ageGroup": "adult",
+      "graveType": "single",
+      "bodyType": "Standard",
+      "headType": "Classic",
+      "heightCm": 110,
+      "design": "Standard",
+      "available": true
+    },
+    {
+      "id": "WT002",
+      "code": "WT002",
+      "name": "Elegant Double Memorial",
+      "aliases": [
+        "Elegant Double",
+        "Double Elegant"
+      ],
+      "price": 19800,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "double",
+      "bodyType": "Standard",
+      "headType": "Elegant",
+      "heightCm": 120,
+      "design": "Elegant",
+      "available": true
+    },
+    {
+      "id": "WT003",
+      "code": "WT003",
+      "name": "Modern Single Memorial",
+      "aliases": [
+        "Modern",
+        "Modern Single"
+      ],
+      "price": 14900,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "single",
+      "bodyType": "Modern",
+      "headType": "Modern",
+      "heightCm": 115,
+      "design": "Modern",
+      "available": true
+    },
+    {
+      "id": "WT004",
+      "code": "WT004",
+      "name": "Child Memorial",
+      "aliases": [
+        "Junior Memorial",
+        "Child Stone"
+      ],
+      "price": 8900,
+      "image": "",
+      "ageGroup": "child",
+      "graveType": "single",
+      "bodyType": "Standard",
+      "headType": "Classic",
+      "heightCm": 75,
+      "design": "Classic",
+      "available": true
+    },
+    {
+      "id": "WT005",
+      "code": "WT005",
+      "name": "Premium Double Memorial",
+      "aliases": [
+        "Premium Double",
+        "Double Premium"
+      ],
+      "price": 24500,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "double",
+      "bodyType": "Premium",
+      "headType": "Premium",
+      "heightCm": 130,
+      "design": "Premium",
+      "available": true
+    },
+    {
+      "id": "WT006",
+      "code": "WT006",
+      "name": "Simple Child Memorial",
+      "aliases": [
+        "Small Child Stone",
+        "Simple Junior"
+      ],
+      "price": 7800,
+      "image": "",
+      "ageGroup": "child",
+      "graveType": "single",
+      "bodyType": "Simple",
+      "headType": "Simple",
+      "heightCm": 70,
+      "design": "Simple",
+      "available": true
+    },
+    {
+      "id": "WT007",
+      "code": "WT007",
+      "name": "Heritage Single Memorial",
+      "aliases": [
+        "Heritage",
+        "Traditional"
+      ],
+      "price": 16500,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "single",
+      "bodyType": "Heritage",
+      "headType": "Heritage",
+      "heightCm": 118,
+      "design": "Heritage",
+      "available": true
+    },
+    {
+      "id": "WT008",
+      "code": "WT008",
+      "name": "Signature Double Memorial",
+      "aliases": [
+        "Signature",
+        "Signature Double"
+      ],
+      "price": 27500,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "double",
+      "bodyType": "Signature",
+      "headType": "Signature",
+      "heightCm": 135,
+      "design": "Signature",
+      "available": true
+    },
+    {
+      "id": "WT009",
+      "code": "WT009",
+      "name": "Contemporary Single Memorial",
+      "aliases": [
+        "Contemporary",
+        "Contemporary Single"
+      ],
+      "price": 17900,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "single",
+      "bodyType": "Contemporary",
+      "headType": "Contemporary",
+      "heightCm": 122,
+      "design": "Contemporary",
+      "available": true
+    },
+    {
+      "id": "WT010",
+      "code": "WT010",
+      "name": "Family Double Memorial",
+      "aliases": [
+        "Family Memorial",
+        "Family Double"
+      ],
+      "price": 22500,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "double",
+      "bodyType": "Family",
+      "headType": "Classic",
+      "heightCm": 125,
+      "design": "Classic",
+      "available": true
+    },
+    {
+      "id": "WT011",
+      "code": "WT011",
+      "name": "Grace Child Memorial",
+      "aliases": [
+        "Grace Junior",
+        "Grace Child"
+      ],
+      "price": 9500,
+      "image": "",
+      "ageGroup": "child",
+      "graveType": "single",
+      "bodyType": "Grace",
+      "headType": "Grace",
+      "heightCm": 78,
+      "design": "Grace",
+      "available": true
+    },
+    {
+      "id": "WT012",
+      "code": "WT012",
+      "name": "Prestige Double Memorial",
+      "aliases": [
+        "Prestige",
+        "Prestige Double"
+      ],
+      "price": 29500,
+      "image": "",
+      "ageGroup": "adult",
+      "graveType": "double",
+      "bodyType": "Prestige",
+      "headType": "Prestige",
+      "heightCm": 140,
+      "design": "Prestige",
+      "available": true
+    }
+  ]
+}
